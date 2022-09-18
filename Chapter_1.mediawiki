@@ -25,6 +25,4 @@ Manage Hosts Side:
     1. Enable and install python
         # yum install python*
 
-========
-ThankYou
-========
+ThankYou!

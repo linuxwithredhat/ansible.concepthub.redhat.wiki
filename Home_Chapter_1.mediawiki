@@ -1,7 +1,7 @@
 Welcome to the ansible.concepthub.redhat wiki!
-======================================
-Ansible Introduction with Installation
-======================================
+
+[Ansible Introduction with Installation]
+
 RHEL SYSTEM ROLES TERMINOLOGY
     a. Ansible Playbook
     b. Inventory

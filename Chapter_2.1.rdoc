@@ -19,10 +19,9 @@ Default Ansible Inventory file Location
   or
   # ansible-config init --disabled -t all > ansible.cfg
   
-Configuration File Precedence
+CONFIGURATION FILE PRECEDENCE
 
-Step_1:
-  Configuration file which will be searched for in the following order:
+Configurations file which will be searched for in the following order:
    • ANSIBLE_CONFIG (environment variable if set)
    • ansible.cfg (in the current directory)
    • ~/.ansible.cfg (in the home directory)
@@ -30,18 +29,18 @@ Step_1:
 
 To check configuration file precedence 
 Method_1:
-  Ansible will process the above list and use the first file found, all others are ignored.
-  ansible --version command to clearly identify which version of Ansible is installed, and which configuration file is being used.
-    # ansible --version
-    ansible [core 2.12.2]
-    config file = /root/ansible.cfg 
-    ..........output omitted...........
+  Ansible will process the above list and use the first file found, all others are ignored. ansible --version command to clearly identify 
+  which version of Ansible is installed, and which configuration file is being used.
+  # ansible --version
+  ansible [core 2.12.2]
+  config file = /root/ansible.cfg 
+  ..........output omitted...........
  
  Method_2:
    Another way to display the active Ansible configuration file is to use the -v option when executing Ansible commands on the command line.
    #ansible servers --list-hosts -v
-     Using /etc/ansible/ansible.cfg as config file
-     ...output omitted...
+   Using /etc/ansible/ansible.cfg as config file
+   ...output omitted...
 
 Managing Settings in the configuration file:
 
@@ -65,5 +64,5 @@ Ansible needs to know how to communicate with its managed hosts. One of the most
   ***• If the remote user is unprivileged, Ansible needs to know if it should try to escalate privileges to root and how to do it (for example, by using sudo)
   ***• Whether or not to prompt for an SSH password or sudo password to log in or gain privileges
   
-  
-                                                                                  PageContinuation_NextChapter2.2
+ 
+                                          PageContinuation_NextChapter2.2

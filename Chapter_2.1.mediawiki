@@ -14,13 +14,14 @@ Default Ansible Inventory file Location
   
   Note:
   # cat /etc/ansible/ansible.cfg
-  already here you noticed that the ansible.cfg file is incomplte. there is no more information inside the file. please carefully read the 
-  following instructions. type:
+  already here you noticed that the ansible.cfg file is incomplte. there is no more information inside the file. 
+  please carefully read the following instructions.
+  type:
   # ansible-config init --disabled > ansible.cfg
   or
   # ansible-config init --disabled -t all > ansible.cfg
   
-configuration file precedence
+Configuration File Precedence
 
 Step1:
   Configuration file which will be searched for in the following order:

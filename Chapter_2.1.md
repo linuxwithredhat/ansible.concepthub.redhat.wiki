@@ -1,0 +1,70 @@
+Default Ansible Configuration File Location
+
+  # cat /etc/ansible/ansible.cfg
+    
+Default Ansible Inventory file Location
+
+  # cat /etc/ansible/hosts
+    
+  NOTE: if you want, you can change your location from the default.
+
+ example:  
+  # copy /etc/ansible/ansible.cfg ~/ansible/ansible.cfg
+  # copy /etc/ansible/hosts ~/ansible/hosts
+  
+  Note:
+  # cat /etc/ansible/ansible.cfg
+  already here you noticed that the ansible.cfg file is incomplte. there is no more information inside the file. please carefully read the 
+  following instructions. type:
+  # ansible-config init --disabled > ansible.cfg
+  or
+  # ansible-config init --disabled -t all > ansible.cfg
+  
+configuration file precedence
+
+Step1:
+  Configuration file which will be searched for in the following order:
+   • ANSIBLE_CONFIG (environment variable if set)
+   • ansible.cfg (in the current directory)
+   • ~/.ansible.cfg (in the home directory)
+   • /etc/ansible/ansible.cfg
+
+To check configuration file precedence 
+Method_1:
+  Ansible will process the above list and use the first file found, all others are ignored.
+  ansible --version command to clearly identify which version of Ansible is installed, and which configuration file is being used.
+    # ansible --version
+    ansible [core 2.12.2]
+    config file = /root/ansible.cfg 
+    ..........output omitted...........
+ 
+ Method_2:
+   Another way to display the active Ansible configuration file is to use the -v option when executing Ansible commands on the command line.
+   #ansible servers --list-hosts -v
+     Using /etc/ansible/ansible.cfg as config file
+     ...output omitted...
+
+Managing Settings in the configuration file:
+
+The Ansible configuration file consists of several sections, with each section containing settings defined as key-value pairs. Section titles are enclosed in square brackets. For basic operation use the following two sections:
+
+  • [defaults] sets defaults for Ansible operation
+  • [privilege_escalation] configures how Ansible performs privilege escalation on managed
+    hosts
+
+CONFIGURING CONNECTIONS
+  • Inventory Location
+  • Connection Settings
+  • Escalating Privileges
+  • Non-SSH Connections
+  
+Ansible needs to know how to communicate with its managed hosts. One of the most common reasons to change the configuration file is to control which methods and users Ansible uses to administer managed hosts. Some of the information needed includes:
+  ***• The location of the inventory that lists the managed hosts and host groups
+  ***• Which connection protocol to use to communicate with the managed hosts (by default, SSH), and whether or not a nonstandard network 
+       port is needed to connect to the server
+  ***• Which remote user to use on the managed hosts; this could be root or it could be an unprivileged user
+  ***• If the remote user is unprivileged, Ansible needs to know if it should try to escalate privileges to root and how to do it (for example, by using sudo)
+  ***• Whether or not to prompt for an SSH password or sudo password to log in or gain privileges
+  
+  
+                                                                                  PageContinuation_NextChapter2.2

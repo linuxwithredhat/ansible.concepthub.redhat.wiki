@@ -1,4 +1,4 @@
-Default Ansible Configuration File Location
+Default Ansible Configuration File Location 
   # cat /etc/ansible/ansible.cfg
     
 Default Ansible Inventory file Location
@@ -21,7 +21,7 @@ Default Ansible Inventory file Location
   
 Configuration File Precedence
 
-Step1:
+Step_1:
   Configuration file which will be searched for in the following order:
    • ANSIBLE_CONFIG (environment variable if set)
    • ansible.cfg (in the current directory)

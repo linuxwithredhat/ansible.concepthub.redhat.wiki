@@ -1,9 +1,7 @@
 Default Ansible Configuration File Location
-
   # cat /etc/ansible/ansible.cfg
     
 Default Ansible Inventory file Location
-
   # cat /etc/ansible/hosts
     
   NOTE: if you want, you can change your location from the default.
